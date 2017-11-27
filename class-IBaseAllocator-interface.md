@@ -1,0 +1,1 @@
+#### IBaseAllocator - The base class interface for allocators of JBM SDK's and is defined within the JBM.SDK.Memory SDK, and this file describes the interface in detail.

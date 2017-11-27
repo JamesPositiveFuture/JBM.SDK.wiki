@@ -1,4 +1,4 @@
-#### SourceCodeInfo() throw() - Copy constructor of the JBM::SourceCodeInfo structure.
+#### SourceCodeInfo(const SourceCodeInfo \& info) throw() - Copy constructor of the JBM::SourceCodeInfo structure.
 
 ****Purpose****
 

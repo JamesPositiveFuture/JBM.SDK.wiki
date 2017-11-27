@@ -12,31 +12,43 @@ DeleteThisObject interface method is designed so that any client of any interfac
 
 ***Example***
 
+     // Declaration, preferably in a header file (.h, .hpp)
+
      class MyClass : public IObject
      {
      public:
-          MyClass() throw()
-          {
-          }
+          MyClass() throw();
 
-          virtual ~MyClass() throw()
-          {
-          }
+          virtual ~MyClass() throw();
 
           // IObject
-          virtual void DeleteThisObject() throw()
-          {
-              delete this;
-          }
+          virtual void DeleteThisObject() throw();
 
-          static void * operator new(size_t nSize) throw()
-          {
-              return some_allocation_function(nSize);
-          }
-
-          static void operator delete(void * lpBuffer) throw()
-          {
-              some_deallocation_function(lpBuffer);
-          }
+          static void * operator new(size_t nSize) throw();
+          static void operator delete(void * lpBuffer) throw();
      };
 `
+     // Implementation, preferably in a .cpp file
+
+     MyClass::MyClass() throw()
+     {
+     }
+
+     MyClass::~MyClass() throw()
+     {
+     }
+
+     void MyClass::DeleteThisObject() throw()
+     {
+         delete this;
+     }
+
+     void * MyClass::operator new(size_t nSize) throw()
+     {
+         return some_allocation_function(nSize);
+     }
+
+     void MyClass::operator delete(void * lpObject) throw()
+     {
+          some_deallocation_function(lpObject);
+     }

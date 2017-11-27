@@ -1,7 +1,6 @@
 Please note: In order to use the JBM.SDK.Memory C++ Library (as with all JBM.SDK C++ libraries - when they are eventually released to the public) you must define one of the following macros.
-    'define JBM_SDK_PLATFORM_32BITS'
 
-    or
+    'define JBM_SDK_PLATFORM_32BITS'
 
     '#define JBM_SDK_PLATFORM_64BITS'
 

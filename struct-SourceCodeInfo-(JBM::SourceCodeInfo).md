@@ -18,6 +18,6 @@
         * [[bool operator!= (const SourceCodeInfo & info) const throw()|SourceCodeInfo::operator!=(const-SourceCodeInfo-reference-info)-const-throw()]]
 * Member Variables
     * Protected
-        * [[AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]]
+        * [[const AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]]
         * [[const AnsiChar * m_pstrFileName|SourceCodeInfo::m_pstrFileName]]
         * [[SizeType m_nLineNumber|SourceCodeInfo::m_nLineNumber]]

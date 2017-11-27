@@ -5,6 +5,7 @@
         * [[SourceCodeInfo() throw()|SourceCodeInfo()-throw()-Default-Constructor]]
         * [[SourceCodeInfo(const AnsiChar * pstrFunctionName, const AnsiChar * pstrFileName, SizeType nLineNumber) throw()|SourceCodeInfo-Data-Init-Constructor]]
         * [[SourceCodeInfo(const SourceCodeInfo & info) throw()|SourceCodeInfo(const-SourceCodeInfo-ref-info)-throw()-Copy-Constructor]]
+        * [[~SourceCodeInfo() throw()|SourceCodeInfo-Destructor]]
 * Member Functions
     * Public
         * [[inline const AnsiChar * GetFunctionName() const throw()|const-AnsiChar-*-GetFunctionName()-const-throw()]]

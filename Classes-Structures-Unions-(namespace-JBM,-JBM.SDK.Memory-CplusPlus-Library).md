@@ -2,6 +2,8 @@
 
 #### Structures
 
+[[struct JBM::SourceCodeInfo|struct-SourceCodeInfo-(JBM::SourceCodeInfo)]]
+
 #### Interfaces (Abstract Classes)
 
 #### Classes

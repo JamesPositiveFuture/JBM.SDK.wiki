@@ -5,6 +5,7 @@
     * Public
         * [[inline const AnsiChar * GetFunctionName() const throw()|const-AnsiChar-*-GetFunctionName()-const-throw()]]
         * [[inline const AnsiChar * GetFileName() const throw()|const-AnsiChar-*-GetFileName()-const-throw()]]
+        * [[inline SizeType GetLineNumber() const throw()|SizeType-GetLineNumber()-const-throw()]]
 * Overloaded Operators
     * Public
         * [[const SourceCodeInfo & operator= (const SourceCodeInfo & info) throw()|SourceCodeInfo::operator=(const-SourceCodeInfo-reference-info)-throw()]]

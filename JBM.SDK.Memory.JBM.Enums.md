@@ -26,4 +26,4 @@
 
 ****AllocationTypeHandle**** - Reserved for future use: Intended to signify a "handle" to an object type, similar if not exactly the same as a handle in Microsoft C++/CLI definition.
 
-****AllocationTypeHandleArray**** - Reserved for future use: Intended to signify a "handle array" to an object type, similar if not exactly the same as a handle in Microsoft C++/CLI definition.
+****AllocationTypeHandleArray**** - Reserved for future use: Intended to signify a "handle array" of an object type, similar if not exactly the same as a handle in Microsoft C++/CLI definition.

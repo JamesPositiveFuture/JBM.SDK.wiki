@@ -31,8 +31,11 @@ DeleteThisObject interface method is designed so that any client of any interfac
      };
 
      #endif
+
+
 `
      #include "MyClass.hpp"
+
      // Implementation, preferably in a .cpp file
 
      MyClass::MyClass() throw()

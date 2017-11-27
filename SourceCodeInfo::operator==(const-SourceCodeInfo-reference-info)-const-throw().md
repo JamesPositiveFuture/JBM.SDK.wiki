@@ -33,7 +33,7 @@ This function does not throw exceptions.
 
     // Declare an object of SourceCodeInfo
 
-    JBM::SourceCodeInfo myInfo(__FUNCTION__, __FILE__, __LINE__); // Use the constructor that initializes the variables
+    JBM::SourceCodeInfo myInfo(__FUNCTION__, __FILE__, __LINE__);
 
 
    // declare 2 more objects of SourceCodeInfo

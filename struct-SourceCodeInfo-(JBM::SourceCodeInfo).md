@@ -3,6 +3,7 @@
 * Constructors/Destructor
     * Public
         * [[SourceCodeInfo() throw()|SourceCodeInfo()-throw()-Default-Constructor]]
+        * [[SourceCodeInfo(const SourceCodeInfo & info) throw()|SourceCodeInfo(const-SourceCodeInfo-ref-info)-throw()-Copy-Constructor]]
 * Member Functions
     * Public
         * [[inline const AnsiChar * GetFunctionName() const throw()|const-AnsiChar-*-GetFunctionName()-const-throw()]]

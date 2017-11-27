@@ -1,3 +1,5 @@
+Please note: In order to use the JBM.SDK.Memory C++ Library (as with all JBM.SDK C++ libraries - when they are eventually released to the public) you must define the macro JBM_SDK_PLATFORM_32BITS or JBM_SDK_PLATFORM_64BITS!
+
 [Typedef's](/JamesPositveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Typedefs) - The typedef's that all JBM.SDK's require. (AnsiChar, Byte, ULong32, etc...)
 
 [Enums](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Enums) (AllocationType for example)

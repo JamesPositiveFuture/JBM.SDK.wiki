@@ -1,1 +1,1 @@
-**** operator= (const SourceCodeInfo \& info) throw() - Assignment operator of struct JBM::SourceCodeInfo
+#### operator= (const SourceCodeInfo \& info) throw() - Assignment operator of struct JBM::SourceCodeInfo

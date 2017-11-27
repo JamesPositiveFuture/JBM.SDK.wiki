@@ -50,4 +50,4 @@ Typedef's for the int and unsigned int built-in types.
 
 Typedef's for the single (32 bit) and double (64 bit) precision floating point values.
 
-### Platform specific typedef's
+#### Platform specific typedefs (32-bit versus 64-bit)

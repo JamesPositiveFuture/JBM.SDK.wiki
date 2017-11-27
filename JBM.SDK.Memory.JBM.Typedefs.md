@@ -35,6 +35,13 @@ JBM standard typedef for the signed 64 bit integer type.
 Unsigned variety of the 64 bit type definition.
 
 `typedef int Integer, Integer32;
+
 typedef unsigned int UInteger, UInteger32;`
 
 Typedef's for the int and unsigned int built-in types.
+
+`typedef float FPValue32, Float32, Float;
+
+typedef double FPValue64, Double64, Double;`
+
+Typedef's for the single (32 bit) and double (64 bit) precision floating point values.

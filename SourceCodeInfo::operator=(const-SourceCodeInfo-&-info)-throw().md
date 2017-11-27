@@ -1,6 +1,6 @@
 #### operator= (const SourceCodeInfo \& info) throw() - Assignment operator of struct JBM::SourceCodeInfo
 
-####Purpose####
+****Purpose****
 
 The purpose of this operator is to assign the value/s (the member variables of the object of this type) of one object to the other object.
 

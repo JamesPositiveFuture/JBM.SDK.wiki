@@ -3,3 +3,5 @@
 [Enums](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Enums) (AllocationType for example)
 
 [Classes/Structures/Unions](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Classes) - The classes/structures and unions that make up the library within the JBM namespace.
+
+[Functions](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Functions) - The global functions that are within this namespace. (Static Member Functions are covered within the respective class)

@@ -1,1 +1,1 @@
-###This page describes the typedef's that are defined within the JBM namespace of the JBM.SDK.Mempory Software Development Kit.
+#### This page describes the typedef's that are defined within the JBM namespace of the JBM.SDK.Mempory Software Development Kit.

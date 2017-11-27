@@ -10,4 +10,4 @@
 		AllocationTypeObjectArray = 5,
 		AllocationTypeHandle = 6,
 		AllocationTypeHandleArray = 7
-	};
+	};`

@@ -25,3 +25,11 @@ The 32-bit signed integer typedef's, I am more partial to the unsigned variety, 
 `typedef unsigned long ULong32, ULong, UInt32;`
 
 My favorite value when it comes to built in types! These are the typedef's for the unsigned 32 bit integer type (unsigned long) in the JBM SDK's.
+
+`typedef long long Long64, LongLong, Int64;`
+
+JBM standard typedef for the signed 64 bit integer type.
+
+`typedef unsigned long long ULong64, ULongLong, UInt64;`
+
+Unsigned variety of the 64 bit type definition.

@@ -6,3 +6,6 @@
 
 ****Purpose****
 This variable is used to store a pointer to the function name of the source code file that this info represents. It is designed to be use set with the \_\_FUNCTION__ builtin macro.
+
+****Type****
+It is a pointer to a a null terminated array of AnsiChar's, or 8 bit character values where the character value '\0' denotes the end of the string, which is the same as integer value 0.

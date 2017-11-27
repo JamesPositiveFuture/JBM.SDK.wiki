@@ -2,4 +2,4 @@
 
 [Enums](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Enums) (AllocationType for example)
 
-[Classes](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Classes) - The classes that make up the library within the JBM namespace.
+[Classes/Structures/Unions](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Classes) - The classes/structures and unions that make up the library within the JBM namespace.

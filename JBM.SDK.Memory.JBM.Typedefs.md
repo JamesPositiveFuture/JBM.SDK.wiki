@@ -21,3 +21,7 @@ Explains itself, typedef'd the unsigned 16 bit integer type, unsigned short to t
 `typedef long Long32, Long, Int32;`
 
 The 32-bit signed integer typedef's, I am more partial to the unsigned variety, but that's okay.
+
+`typedef unsigned long ULong32, ULong, UInt32;`
+
+My favorite value when it comes to built in types! These are the typedef's for the unsigned 32 bit integer type (unsigned long) in the JBM SDK's.

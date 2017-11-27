@@ -12,6 +12,8 @@
 * AllocationTypeHandle = 6,
 * AllocationTypeHandleArray = 7
 
+####****Base Type: JBM::UShort16****
+
 ****AllocationTypeDefaultValue**** - this is the default value for the type, it is mainly defined to be able to have an initialization value for values of this enum type.
 
 ****AllocationTypeGeneral**** - this is the value used for any allocation that does not fit the above allocation types and can be used as a custom value if so desired.

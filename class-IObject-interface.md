@@ -10,7 +10,7 @@ The purpose of the IObject interface is to define a base object interface for al
 
 DeleteThisObject interface method is designed so that any client of any interface can delete the object regardless of who allocated it, and allows someone to define static operator new/delete for their class type, implement IObject, and call your own version of delete within DeleteThisObject() implementation, and it's guaranteed the correct version will be called.
 
-***Example***
+****Example****
 
      // Declaration, preferably in a header file (.h, .hpp)
      #ifndef __MYCLASS_HPP__
@@ -33,10 +33,10 @@ DeleteThisObject interface method is designed so that any client of any interfac
      #endif
 
 
+     // Implementation, preferably in a .cpp file
+
 `
      #include "MyClass.hpp"
-
-     // Implementation, preferably in a .cpp file
 
      MyClass::MyClass() throw()
      {

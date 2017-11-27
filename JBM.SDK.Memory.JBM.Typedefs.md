@@ -52,12 +52,12 @@ Typedef's for the single (32 bit) and double (64 bit) precision floating point v
 
 #### Platform specific typedefs (32-bit versus 64-bit)
 
-`\#if defined(JBM_SDK_PLATFORM_32BITS)`
+`#if defined(JBM_SDK_PLATFORM_32BITS)`
 
     `typedef UInteger SizeType;`
     `typedef Integer SignedSizeType;`
 
-`\#elif defined(JBM_SDK_PLATFORM_64BITS)`
+`#elif defined(JBM_SDK_PLATFORM_64BITS)`
 
     `typedef ULong64 SizeType;`
     `typedef Long64 SignedSizeType;`

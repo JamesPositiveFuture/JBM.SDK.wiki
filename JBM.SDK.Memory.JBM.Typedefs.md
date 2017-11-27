@@ -49,3 +49,5 @@ Typedef's for the int and unsigned int built-in types.
 `typedef double FPValue64, Double64, Double;`
 
 Typedef's for the single (32 bit) and double (64 bit) precision floating point values.
+
+### Platform specific typedef's

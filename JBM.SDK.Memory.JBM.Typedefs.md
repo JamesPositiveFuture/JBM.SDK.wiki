@@ -5,3 +5,7 @@
 AnsiChar is the typename used for referencing all 8 bit 'character' values. That is when the value is to be thought of as a 'character' and not a signed 8-bit integer, AnsiChar is the typename used.
 
 Int8 will be used in reference when the type is to be thought of as a signed 8 bit integer value.
+
+`typedef unsigned char Byte, UInt8`
+
+Byte is the typename used for general purpose use of the built-in unsigned char type. Almost anywhere/everywhere except when the value is to be thought of as an unsigned 8 bit integer (that means's it's actual integer value is being formatted, something similar) then it is treated as the Byte typename.

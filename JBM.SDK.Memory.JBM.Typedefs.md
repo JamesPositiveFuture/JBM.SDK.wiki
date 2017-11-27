@@ -70,6 +70,10 @@ Typedef's for the single (32 bit) and double (64 bit) precision floating point v
 
 This is the the function pointer definition for the destructor stub function designed to work with the the allocators in order to be able to delete objects and object arrays without having to know themselves the exact type.
 
+****Calling Convention****
+
+JBM_SDK_CALL - This is platform dependent, but is defined to be __stdcall on 32 bit Windows, and __fastcall on 64 bit Windows.
+
 ****Parameters:****
 
     void * lpObject - Pointer to the object, or the base of the array (which is the first object) in the case of multiple objects (array data)

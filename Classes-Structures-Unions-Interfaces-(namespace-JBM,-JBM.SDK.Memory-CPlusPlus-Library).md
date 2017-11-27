@@ -6,4 +6,6 @@
 
 #### Interfaces (Abstract Classes)
 
+[[class JBM::IObject|class-IObject-interface]]
+
 #### Classes

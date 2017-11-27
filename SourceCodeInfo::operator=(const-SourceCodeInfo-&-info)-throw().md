@@ -20,6 +20,10 @@ const JBM::SourceCodeInfo & info
 
 This argument is a reference to the SourceCodeInfo object that you wish to assign to the object.
 
+****Exceptions****
+
+This function does not throw exceptions.
+
 
 ****Example Syntax****
 

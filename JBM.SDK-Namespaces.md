@@ -2,7 +2,4 @@
 
 #### Namespaces
 
-
-    ``namespace JBM
-      {
-      }``
+    [namespace JBM](/JamesPositveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM-Namespace)

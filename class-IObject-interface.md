@@ -12,7 +12,7 @@ DeleteThisObject interface method is designed so that any client of any interfac
 
 ***Example***
 
-`    class MyClass : public IObject
+`        class MyClass : public IObject
      {
      public:
           MyClass() throw()

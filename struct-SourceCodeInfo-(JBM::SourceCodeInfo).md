@@ -4,7 +4,7 @@
 * Member Functions
 * Overloaded Operators
     * Public
-        * [[const SourceCodeInfo & operator= (const SourceCodeInfo & info) throw()|SourceCodeInfo::operator=(const SourceCodeInfo &)]]
+        * [[const SourceCodeInfo & operator= (const SourceCodeInfo & info) throw()|SourceCodeInfo::operator=(const-SourceCodeInfo-&-info)-throw]]
 * Member Variables
     * Protected
         * [[AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]]

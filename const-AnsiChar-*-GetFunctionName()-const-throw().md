@@ -2,7 +2,7 @@
 
 ****Purpose****
 
-The purpose of this function is to retrieve the pointer to the null terminator array of characters that represent the function name of the source code file this info represents.
+The purpose of this function is to retrieve the pointer to the null terminator array of characters that represents the function name of the source code file this info represents.
 
 ****Return Value****
 

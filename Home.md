@@ -2,4 +2,4 @@
 ___
 
 ### *C++
-####    *[JBM.SDK](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory-CPlusPlus-Library)
+####    *[JBM.SDK.Memory](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory-CPlusPlus-Library)

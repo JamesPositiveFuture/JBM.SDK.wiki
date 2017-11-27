@@ -46,6 +46,6 @@ This function does not throw exceptions.
     // Call the assignment operator of SourceCodeInfo to assign myInfo to myInfo2
 
 
-    myInfo2 = myInfo;
+    ****myInfo2 = myInfo;****
 
 }`

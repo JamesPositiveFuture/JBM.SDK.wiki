@@ -2,6 +2,8 @@
 
 * Constructors/Destructor
 * Member Functions
+    * Public
+        * [[inline const AnsiChar * GetFunctionName() const throw()|const-AnsiChar-*-GetFunctionName()-const-throw()]]
 * Overloaded Operators
     * Public
         * [[const SourceCodeInfo & operator= (const SourceCodeInfo & info) throw()|SourceCodeInfo::operator=(const-SourceCodeInfo-reference-info)-throw()]]

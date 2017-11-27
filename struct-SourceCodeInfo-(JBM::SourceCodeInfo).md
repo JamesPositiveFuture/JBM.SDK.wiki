@@ -1,6 +1,8 @@
 #### This page describes JBM::SourceCodeInfo structure that is within the JBM namespace of the JBM.SDK.Memory C++ Library.
 
 * Constructors/Destructor
+    * Public
+        * [[SourceCodeInfo() throw()|SourceCodeInfo()-throw()-Default-Constructor]]
 * Member Functions
     * Public
         * [[inline const AnsiChar * GetFunctionName() const throw()|const-AnsiChar-*-GetFunctionName()-const-throw()]]

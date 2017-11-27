@@ -36,6 +36,7 @@ This function does not throw exceptions.
     JBM::SourceCodeInfo myInfo(__FUNCTION__, __FILE__, __LINE__); // Use the constructor that initializes the variables
 
    // declare 2 more objects of SourceCodeInfo
+
    JBM::SourceCodeInfo myInfo2(myInfo), myInfo3;
 
    myInfo3.SetLineNumber(512);

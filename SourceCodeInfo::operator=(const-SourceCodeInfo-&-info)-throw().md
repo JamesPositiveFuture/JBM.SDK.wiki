@@ -21,8 +21,6 @@ The purpose of this operator is to assign the value/s (the member variables of t
 
     // ... Do some other code here
 
-    / ...
-
 
     // Call the assignment operator of SourceCodeInfo to assign myInfo to myInfo2
 

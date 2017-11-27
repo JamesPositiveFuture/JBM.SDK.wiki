@@ -70,6 +70,6 @@ Typedef's for the single (32 bit) and double (64 bit) precision floating point v
 
 This is the the function pointer definition for the destructor stub function designed to work with the the allocators in order to be able to delete objects and object arrays without having to know themselves the exact type.
 
-Parmaters:
+****Parmameters:****
     void * lpObject - Pointer to the object, or the base of the array (which is the first object) in the case of multiple objects (array data)
     SizeType nObjectCount - the amount of objects that must be "destroyed", that is how many objects to call the destructor on.

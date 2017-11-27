@@ -36,28 +36,28 @@ void TestFunction()
     JBM::SourceCodeInfo myInfo(__FUNCTION__, __FILE__, __LINE__);
 
 
-   // declare 2 more objects of SourceCodeInfo
+    // declare 2 more objects of SourceCodeInfo
 
-   JBM::SourceCodeInfo myInfo2(myInfo), myInfo3;
+    JBM::SourceCodeInfo myInfo2(myInfo), myInfo3;
 
-   myInfo3.SetLineNumber(512);
+    myInfo3.SetLineNumber(512);
 
-   // compare myInfo and myInfo2, they should be equal
+    // compare myInfo and myInfo2, they should be equal
 
 
-   if (myInfo == myInfo2)
+    if (myInfo == myInfo2)
 
-   {
+    {
 
-       // Display some info here
+        // Display some info here
 
-   }
+    }
 
-   // compare myInfo2 and myInfo3, compare versus false so the code will execute
+    // compare myInfo2 and myInfo3, compare versus false so the code will execute
 
-   if ( (myInfo == myInfo2) == false)
-   {
-       // display some other info here
-   }
+    if ( (myInfo == myInfo2) == false)
+    {
+        // display some other info here
+    }
 
 }

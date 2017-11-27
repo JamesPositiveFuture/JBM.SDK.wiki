@@ -13,6 +13,8 @@ DeleteThisObject interface method is designed so that any client of any interfac
 ***Example***
 
      // Declaration, preferably in a header file (.h, .hpp)
+     #ifndef __MYCLASS_HPP__
+     #define __MYCLASS_HPP__
 
      class MyClass : public IObject
      {
@@ -27,7 +29,10 @@ DeleteThisObject interface method is designed so that any client of any interfac
           static void * operator new(size_t nSize) throw();
           static void operator delete(void * lpBuffer) throw();
      };
+
+     #endif
 `
+     #include "MyClass.hpp"
      // Implementation, preferably in a .cpp file
 
      MyClass::MyClass() throw()

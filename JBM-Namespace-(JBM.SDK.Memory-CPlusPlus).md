@@ -4,7 +4,7 @@ Please note: In order to use the JBM.SDK.Memory C++ Library (as with all JBM.SDK
 
     '#define JBM_SDK_PLATFORM_64BITS'
 
-[Typedef's](/JamesPositveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Typedefs) - The typedef's that all JBM.SDK's require. (AnsiChar, Byte, ULong32, etc...)
+[Typedef's](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Typedefs) - The typedef's that all JBM.SDK's require. (AnsiChar, Byte, ULong32, etc...)
 
 [Enums](/JamesPositiveFuture/JBM.SDK/wiki/JBM.SDK.Memory.JBM.Enums) (AllocationType for example)
 

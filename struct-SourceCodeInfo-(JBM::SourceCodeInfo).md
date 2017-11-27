@@ -6,5 +6,5 @@
 * Member Variables
     * Protected
         * [[AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]]
-        * const AnsiChar * m_pstrFileName
+        * [[const AnsiChar * m_pstrFileName|SourceCodeInfo::m_pstrFileName]]
         * SizeType m_nLineNumber

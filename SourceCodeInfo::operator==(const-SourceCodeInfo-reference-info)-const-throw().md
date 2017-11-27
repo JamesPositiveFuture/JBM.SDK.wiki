@@ -27,9 +27,9 @@ This function does not throw exceptions.
 
 ****Example Syntax****
 
-`void TestFunction()'
+void TestFunction()
 
-'{
+{
 
     // Declare an object of SourceCodeInfo
 
@@ -60,4 +60,4 @@ This function does not throw exceptions.
        // display some other info here
    }
 
-}`
+}

@@ -32,9 +32,8 @@ NOTE: Generally, you are encouraged not to call the destructor explicitly, you c
     // If you want to call the destructor explicitly, you are encouraged to use the inline placement new on a buffer yourself, such as the below
 
     // DO NOT MAKE A HABIT OF THIS, BUT IT WORKS
-    const SizeType nObjectSize = sizeof(JBM::SourceCodeInfo);
 
-    unsigned char ucBufferData[nObjectSize];
+    unsigned char ucBufferData[sizeof(JBM::SourceCodeInfo)];
     void * pBufferAddress = &ucBufferData[0];
 
     // placement new operator, calls constructor and constructs the object at pBufferAddress

@@ -17,3 +17,7 @@ This is pretty much self explanatory. There is no secret as to what this typedef
 `typedef unsigned short UShort16, UShort, UInt16;`
 
 Explains itself, typedef'd the unsigned 16 bit integer type, unsigned short to the above typenames.
+
+'typedef long Long32, Long, Int32;'
+
+The 32-bit signed integer typedef's, I am more partial to the unsigned variety, but that's okay.

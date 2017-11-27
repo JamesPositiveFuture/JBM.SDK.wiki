@@ -63,3 +63,9 @@ Typedef's for the single (32 bit) and double (64 bit) precision floating point v
     `typedef Long64 SignedSizeType;`
 
 `#endif`
+
+#### Function Pointer Typedef's
+
+`typedef void (JBM_SDK_CALL * PFN_DestructorStubFunction)(void * lpObject, SizeType nObjectCount);`
+
+This is the the function pointer definition for the destructor stub function designed to work with the the allocators in order to be able to delete objects and object arrays without having to know themselves the exact type.

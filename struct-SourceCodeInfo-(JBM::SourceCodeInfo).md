@@ -6,6 +6,7 @@
     * Public
         * [[const SourceCodeInfo & operator= (const SourceCodeInfo & info) throw()|SourceCodeInfo::operator=(const-SourceCodeInfo-reference-info)-throw()]]
         * [[bool operator== (const SourceCodeInfo & info) const throw()|SourceCodeInfo::operator==(const-SourceCodeInfo-reference-info)-const-throw()]]
+        * [[bool operator!= (const SourceCodeInfo & info) const throw()|SourceCodeInfo::operator!=(const-SourceCodeInfo-reference-info)-const-throw()]]
 * Member Variables
     * Protected
         * [[AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]]

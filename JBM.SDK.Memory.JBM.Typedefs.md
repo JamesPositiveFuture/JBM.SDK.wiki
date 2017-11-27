@@ -6,6 +6,10 @@ AnsiChar is the typename used for referencing all 8 bit 'character' values. That
 
 Int8 will be used in reference when the type is to be thought of as a signed 8 bit integer value.
 
+`typedef wchar_t UniChar, UnicodeChar;`
+
+UniChar is the typename used for referencing all 16 bit 'character' values, that is UNICODE text characters. It represents the wchar_t built-in type.
+
 `typedef unsigned char Byte, UInt8`
 
 Byte is the typename used for general purpose use of the built-in unsigned char type. Almost anywhere/everywhere except when the value is to be thought of as an unsigned 8 bit integer (that means's it's actual integer value is being formatted, something similar) then it is treated as the Byte typename.

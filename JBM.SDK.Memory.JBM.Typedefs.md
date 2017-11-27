@@ -13,3 +13,7 @@ Byte is the typename used for general purpose use of the built-in unsigned char 
 `typedef short Short16, Int16, Short;`
 
 This is pretty much self explanatory. There is no secret as to what this typedef statement is for, it simply states that the signed 16 bit integer type short is to be referenced as the above typenames.
+
+`typedef unsigned short UShort16, UShort, UInt16;`
+
+Explains itself, typedef'd the unsigned 16 bit integer type, unsigned short to the above typenames.

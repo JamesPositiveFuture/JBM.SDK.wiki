@@ -24,9 +24,9 @@ The purpose of this operator is to assign the value/s (the member variables of t
     / ...
 
 
-    // Call the assignment operator of SourceCodeInfo to assign myInfo2 to myInfo
+    // Call the assignment operator of SourceCodeInfo to assign myInfo to myInfo2
 
 
-    myInfo = myInfo2;
+    myInfo2 = myInfo;
 
 }`

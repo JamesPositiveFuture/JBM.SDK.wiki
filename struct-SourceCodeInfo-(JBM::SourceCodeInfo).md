@@ -5,6 +5,6 @@
 * Overloaded Operators
 * Member Variables
     * Protected
-        * [[AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]
+        * [[AnsiChar * m_pstrFunctionName|SourceCodeInfo::m_pstrFunctionName]]
         * const AnsiChar * m_pstrFileName
         * SizeType m_nLineNumber

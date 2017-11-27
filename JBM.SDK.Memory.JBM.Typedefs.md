@@ -9,3 +9,7 @@ Int8 will be used in reference when the type is to be thought of as a signed 8 b
 `typedef unsigned char Byte, UInt8`
 
 Byte is the typename used for general purpose use of the built-in unsigned char type. Almost anywhere/everywhere except when the value is to be thought of as an unsigned 8 bit integer (that means's it's actual integer value is being formatted, something similar) then it is treated as the Byte typename.
+
+`typedef short Short16, Int16, Short;`
+
+This is pretty much self explanatory. There is no secret as to what this typedef statement is for, it simply states that the signed 16 bit integer type short is to be referenced as the above typenames.

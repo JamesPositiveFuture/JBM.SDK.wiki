@@ -33,3 +33,8 @@ JBM standard typedef for the signed 64 bit integer type.
 `typedef unsigned long long ULong64, ULongLong, UInt64;`
 
 Unsigned variety of the 64 bit type definition.
+
+`typedef int Integer, Integer32;
+typedef unsigned int UInteger, UInteger32;`
+
+Typedef's for the int and unsigned int built-in types.

@@ -8,4 +8,6 @@
 
 [[class JBM::IObject|class-IObject-interface]]
 
+[[class JBM::IBaseAllocator|class-IBaseAllocator-interface]]
+
 #### Classes
